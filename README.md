@@ -225,37 +225,18 @@ These metrics help determine the overall detection performance.
 
 # 🖼 Results
 
-## Input Image
 
-
-
-```
-<img width="1505" height="660" alt="hh" src="https://github.com/user-attachments/assets/77e24661-1c33-4798-bd5a-9e3504bcb0cd" />
-
-<img width="1600" height="796" alt="helmet " src="https://github.com/user-attachments/assets/8700e2ff-c29e-4eef-9952-9c2ae66d97ec" />
-```
-
----
 
 ## Detection Result
 
-(Add Screenshot Here)
 
-```
-images/output.jpg
-```
 
----
+<img width="1505" height="660" alt="hh" src="https://github.com/user-attachments/assets/77e24661-1c33-4798-bd5a-9e3504bcb0cd" />
 
-## Training Results
+<img width="1600" height="796" alt="helmet " src="https://github.com/user-attachments/assets/8700e2ff-c29e-4eef-9952-9c2ae66d97ec" />
 
-(Add Screenshot)
 
-```
-images/results.png
-```
 
----
 
 ## Confusion Matrix
 
