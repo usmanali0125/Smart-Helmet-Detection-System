@@ -65,7 +65,7 @@ The primary objectives of this project are:
 
 <img width="1076" height="631" alt="image" src="https://github.com/user-attachments/assets/3e42063d-5988-49f9-8925-2d7d0c0694c9" />
 
-<img width="1600" height="796" alt="helmet " src="https://github.com/user-attachments/assets/8700e2ff-c29e-4eef-9952-9c2ae66d97ec" />
+
 
 # 📊 Dataset
 
@@ -227,10 +227,12 @@ These metrics help determine the overall detection performance.
 
 ## Input Image
 
-(Add Screenshot Here)
+
 
 ```
-images/input.jpg
+<img width="1505" height="660" alt="hh" src="https://github.com/user-attachments/assets/77e24661-1c33-4798-bd5a-9e3504bcb0cd" />
+
+<img width="1600" height="796" alt="helmet " src="https://github.com/user-attachments/assets/8700e2ff-c29e-4eef-9952-9c2ae66d97ec" />
 ```
 
 ---
